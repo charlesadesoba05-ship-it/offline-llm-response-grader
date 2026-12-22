@@ -1,0 +1,9 @@
+[server]
+# Private data: only this computer can open the app.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#257de0"
