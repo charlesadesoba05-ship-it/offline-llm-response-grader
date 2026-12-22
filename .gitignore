@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# Your ratings and reports stay on your laptop.
+*.db
+*.db-journal
+/reports/
+/private/
